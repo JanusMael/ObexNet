@@ -3,7 +3,7 @@
 [![CI](https://github.com/JanusMael/ObexNet/actions/workflows/ci.yml/badge.svg)](https://github.com/JanusMael/ObexNet/actions/workflows/ci.yml)
 [![Release](https://github.com/JanusMael/ObexNet/actions/workflows/release.yml/badge.svg)](https://github.com/JanusMael/ObexNet/actions/workflows/release.yml)
 [![Latest Release](https://img.shields.io/github/v/release/JanusMael/ObexNet?label=latest)](https://github.com/JanusMael/ObexNet/releases/latest)
-[![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/download/dotnet/10.0)
+[![.NET 11](https://img.shields.io/badge/.NET-11-512BD4)](https://dotnet.microsoft.com/download/dotnet/11.0)
 
 **ObexNet** launches a Windows program under a debugger and stops chosen DLLs from loading into it — at startup or later at runtime. It is built for malware analysis and security research, where you want to spawn a sample with a specific library (for example `amsi.dll` or an EDR/monitoring hook) prevented from ever attaching.
 
@@ -48,8 +48,8 @@ The state machine is a faithful recreation of the original obex debug loop:
 ## Requirements
 
 - **Windows**, 64-bit — **x64** or **ARM64**. ObexNet refuses to run on 32-bit processes or non-Windows hosts.
-- **To run a prebuilt release:** nothing else. The binary is self-contained.
-- **To build from source:** the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
+- **To run a prebuilt release:** no .NET install; the binary is self-contained. Releases after `v2026.3.907` carry .NET 11, which on x64 needs a processor with `x86-64-v2` (SSE4.2 and POPCNT, as Windows 11 24H2 does). A virtual machine can present an older processor than its host's; there, use `v2026.3.907`.
+- **To build from source:** the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0).
 
 ## Download
 
@@ -156,7 +156,7 @@ Features ObexNet adds on top of the original C tool:
 
 ## Building from source
 
-Requires the .NET 10 SDK.
+Requires the .NET 11 SDK.
 
 ```shell
 dotnet build ObexNet.sln

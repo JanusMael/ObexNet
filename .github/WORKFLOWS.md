@@ -215,7 +215,7 @@ wired up. Add the step body as documented in the comment block at the top of
 
 | Variable | Used in | Default | Purpose |
 |----------|---------|---------|---------|
-| `DOTNET_VERSION` | `ci.yml`, `release.yml` | `'10.x'` | .NET SDK version for all `setup-dotnet` steps |
+| `DOTNET_VERSION` | `ci.yml`, `release.yml` | `'11.x'` | .NET SDK version for all `setup-dotnet` steps |
 | `APP_NAME` | `release.yml` | `ObexNet` | Release title prefix + download-table heading. Archive filenames are produced by `publish.ps1` from the project name — changing `APP_NAME` only affects the visible release metadata. |
 
 Variables are optional — hardcoded defaults are used when a variable is not

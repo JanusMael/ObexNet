@@ -22,9 +22,9 @@ env:
 #
 # Repository variables (Settings → Variables → Actions → New repository variable):
 #
-#   DOTNET_VERSION         .NET SDK version string, e.g. '10.x'.  Replace the
-#                          hardcoded '10.x' in each setup-dotnet step:
-#                            dotnet-version: ${{ vars.DOTNET_VERSION || '10.x' }}
+#   DOTNET_VERSION         .NET SDK version string, e.g. '11.x'.  Replace the
+#                          hardcoded '11.x' in each setup-dotnet step:
+#                            dotnet-version: ${{ vars.DOTNET_VERSION || '11.x' }}
 
 jobs:
 
@@ -45,10 +45,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Setup .NET 10
+      - name: Setup .NET 11
         uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: '10.x'
+          dotnet-version: '11.x'
 
       - name: Restore
         run: dotnet restore ObexNet.sln
@@ -86,10 +86,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Setup .NET 10
+      - name: Setup .NET 11
         uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: '10.x'
+          dotnet-version: '11.x'
 
       - name: Publish (win-x64)
         shell: pwsh

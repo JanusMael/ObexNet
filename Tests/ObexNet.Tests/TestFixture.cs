@@ -25,12 +25,12 @@ public abstract class TestFixture
             var frameworkName = new FrameworkName(attr.FrameworkName);
             if (frameworkName.Identifier == ".NETCoreApp")
             {
-                // Converts ".NETCoreApp,Version=v10.0" to "net10.0"
+                // Converts ".NETCoreApp,Version=v11.0" to "net11.0"
                 return $"net{frameworkName.Version.Major}.{frameworkName.Version.Minor}";
             }
         }
         
-        return "net10.0"; // Fallback default
+        return "net11.0"; // Fallback default
     }
     
     protected static string GetBuildConfig(DirectoryInfo currentDir)

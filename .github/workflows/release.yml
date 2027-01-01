@@ -61,10 +61,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Setup .NET 10
+      - name: Setup .NET 11
         uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: '10.x'
+          dotnet-version: '11.x'
 
       - run: dotnet restore ObexNet.sln
 
@@ -94,10 +94,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Setup .NET 10
+      - name: Setup .NET 11
         uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: '10.x'
+          dotnet-version: '11.x'
 
       # Exported via GITHUB_ENV (not a job-level env:) so there is exactly one
       # definition of PublicVersion and it is already stripped of the `v`.

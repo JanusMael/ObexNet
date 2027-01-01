@@ -23,7 +23,7 @@
       Gated on _IsPublishing (set by `dotnet publish`) rather than on Configuration=Release so a
       plain `dotnet build -c Release` stays framework-dependent and RID-less: SelfContained=true on
       its own makes the SDK auto-pick the host RID and move the output under
-      bin/Release/net10.0/<rid>/, which would break the test fixture's
+      bin/Release/net11.0/<rid>/, which would break the test fixture's
       ObexNet/bin/<Config>/<tfm>/ObexNet.exe lookup.
     -->
     <PropertyGroup Condition="'$(_IsPublishing)' == 'true'">
